@@ -1,6 +1,4 @@
-# Mouse AutoClicker ---learning Project
-
-学习性质的项目,小玩具,功能较少。
+# Mouse AutoClicker 
 
 ## 实现的方式
 
